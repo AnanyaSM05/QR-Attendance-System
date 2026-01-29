@@ -1,3 +1,20 @@
+# QR-Based School Attendance System
+
+The QR-Based School Attendance System is a smart and efficient application designed to automate student attendance using QR code scanning. This system reduces manual work, saves time, and ensures accurate attendance records in schools or colleges.
+
+## 🚀 Features
+- QR code generation for students
+- QR code scanning to mark attendance
+- Automatic attendance recording
+- Date-wise attendance tracking
+- Simple and user-friendly interface
+- Secure and fast attendance process
+
+## 🏫 Use Case
+- School attendance management
+- College classroom attendance
+- Workshops and training programs
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
